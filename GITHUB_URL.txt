@@ -1,0 +1,2 @@
+https://github.com/wxbde/academic-ppt-generation-editing-skill
+SKILL.md

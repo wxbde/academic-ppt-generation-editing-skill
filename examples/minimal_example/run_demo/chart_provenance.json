@@ -1,0 +1,28 @@
+{
+  "policy": {
+    "reference_only": "只能使用论文原图/原文题注；禁止凭空生成曲线或改写图形",
+    "data_binding_allowed": "允许按原表数值重绘，须保留数值、单位、图号与来源定位",
+    "placeholder_no_data": "无图源时保留标注占位图并披露原因"
+  },
+  "charts": [
+    {
+      "id": "图1",
+      "caption": "图1：不同方法在困难子集上的结构准确率对比。横轴为样本难度，纵轴为结构准确率。",
+      "source_class": "placeholder",
+      "redraw_policy": "placeholder_no_data",
+      "reason": "图源缺失，已生成标注占位图；不得据此重绘数据",
+      "source_origin": "placeholder_generated",
+      "caption_locator": {
+        "page": 1,
+        "block": 5,
+        "quote": "图1：不同方法在困难子集上的结构准确率对比。横轴为样本难度，纵轴为结构准确率。"
+      }
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "reference_only": 0,
+    "data_binding_allowed": 0,
+    "placeholder": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "pptx": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\deck.pptx",
+  "pptx_sha256": "8a40d1aad531b321f7b786e69edc86717ac64823d430339aab687294233dc8a5",
+  "slide_count": 7,
+  "exported_at": "2026-12-10T18:53:01+08:00",
+  "status": "ok",
+  "exporter": "powerpoint_com",
+  "command": "powershell.exe -NoProfile -NonInteractive -Command \"; $OutputEncoding = [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; $ErrorActionPreference = 'Stop'; $app = New-Object -ComObject PowerPoint.Application; $prs = $app.Presentations.Open('D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\deck.pptx', $true, $false, $false); $prs.SaveAs('D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\deck.pdf', 32); $n = $prs.Slides.Count; for ($i = 1; $i -le $n; $i++) {;   $name = ('slide-{0:D2}.png' -f $i);   $prs.Slides.Item($i).Export((Join-Path 'D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\render' $name), 'PNG', 1280, 720); }; $prs.Close(); $app.Quit(); \"",
+  "warnings": [],
+  "pdf": {
+    "path": "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\deck.pdf",
+    "sha256": "f003251757f99bff101be7eb7c68c19d21730691c54bf14317721405d85dfe34",
+    "size_bytes": 355316,
+    "page_count": 7,
+    "page_count_method": "pymupdf"
+  },
+  "png_count": 7,
+  "render_method": "powerpoint_com_slide_export",
+  "png_files": [
+    "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\render\\slide-01.png",
+    "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\render\\slide-02.png",
+    "D:\\workbuddy\\2026-12-09-15-27-39\\local-test\\6ad93034\\run_demo-refresh2\\render\\slide-03.png",
+    "..."
+  ],
+  "font_substitution_check": "导出器未提供字体替换报告；需人工比对 render/*.png 与 pptx 渲染"
+}

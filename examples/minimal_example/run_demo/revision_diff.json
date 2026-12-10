@@ -1,0 +1,79 @@
+{
+  "at": "2026-12-10T18:52:57+08:00",
+  "versions": [
+    "v001",
+    "v002",
+    "v003",
+    "v004"
+  ],
+  "changes": [
+    {
+      "instruction": {
+        "page": 2,
+        "action": "compress",
+        "target": "claim",
+        "max_chars": 36
+      },
+      "action": "compress",
+      "status": "applied",
+      "page_changes": [
+        {
+          "page_no": 2,
+          "field": "claim",
+          "before": "实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。",
+          "after": "实验采用公开数据集，按 7:1:2 划分训练、验证与测试集。",
+          "unified_diff": ""
+        }
+      ],
+      "preserved_facts": [
+        "7",
+        "1",
+        "2"
+      ],
+      "from_version": "v001",
+      "to_version": "v002"
+    },
+    {
+      "instruction": {
+        "page": 5,
+        "action": "replace_figure",
+        "figure": "图1"
+      },
+      "action": "replace_figure",
+      "status": "applied",
+      "page_changes": [
+        {
+          "page_no": 5,
+          "field": "figure_refs",
+          "before": "图1",
+          "after": "图1",
+          "unified_diff": ""
+        }
+      ],
+      "from_version": "v002",
+      "to_version": "v003"
+    },
+    {
+      "instruction": {
+        "page": 7,
+        "action": "language",
+        "language": "en"
+      },
+      "action": "language",
+      "status": "applied",
+      "page_changes": [
+        {
+          "page_no": 7,
+          "field": "notes",
+          "before": "【承上启下】承接「局限与不确定性」。\n【口头强调】本文针对有限样本条件下的表格结构识别提出轻量对齐方法（讲到这里时可放慢，用一句话说清因果）\n【讲述提示】回扣研究问题逐项作答，不引入新数值；给出一句可带走的结论。\n【证据定位】p1/block7、p1/block4；被追问时回到论文原文逐字核对，不要在页面上补写论文没有的数值。",
+          "after": "【承上启下】承接「局限与不确定性」。\n【口头强调】本文针对有限样本条件下的表格结构识别提出轻量对齐方法（讲到这里时可放慢，用一句话说清因果）\n【讲述提示】回扣研究问题逐项作答，不引入新数值；给出一句可带走的结论。\n【证据定位】p1/block7、p1/block4；被追问时回到论文原文逐字核对，不要在页面上补写论文没有的数值。\n【语言提示】术语按论文原词保留；英文稿请人工核对翻译，数值与符号不变。",
+          "unified_diff": "--- \n+++ \n@@ -4 +4,2 @@\n 【证据定位】p1/block7、p1/block4；被追问时回到论文原文逐字核对，不要在页面上补写论文没有的数值。\n+【语言提示】术语按论文原词保留；英文稿请人工核对翻译，数值与符号不变。"
+        }
+      ],
+      "scope": "notes_only",
+      "from_version": "v003",
+      "to_version": "v004"
+    }
+  ],
+  "page_diff_count": 3
+}

@@ -1,0 +1,5 @@
+[
+  {"page": 2, "action": "compress", "target": "claim", "max_chars": 36},
+  {"page": 5, "action": "replace_figure", "figure": "图1"},
+  {"page": 7, "action": "language", "language": "en"}
+]
